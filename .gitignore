@@ -1,7 +1,7 @@
 .env
 node_modules/
 .venv/
-_pycache__/
+__pycache__/
 dist/
 
 venv/
